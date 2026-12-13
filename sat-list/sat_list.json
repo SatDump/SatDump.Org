@@ -205,7 +205,7 @@
     "agency": "AST + SpaceMobile",
     "start": "11-09-2022",
     "end": "",
-    "description": "Encrypted mobile communicatino satellite, contains an engineering camera.",
+    "description": "Encrypted mobile communication satellite, contains an engineering camera.",
     "signals": [
         {
             "name": "Dump",
